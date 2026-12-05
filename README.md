@@ -1,15 +1,14 @@
 # HALO by LYRA — downloads
 
 HALO is a free, local-first AI workspace: **Halo Office** (your team of AI agents) and the **Halo notch app** for Mac.
-Website: https://www.lyraengine.site
+Website: https://www.lyraengine.site/?ref=github
 
 This repository only hosts the installers. Get the latest from **[Releases](https://github.com/Josekpapa/halo-releases/releases/latest)**.
 
 | Download | For |
 |---|---|
-| [HALO-Office-mac-apple-silicon.dmg](https://github.com/Josekpapa/halo-releases/releases/latest/download/HALO-Office-mac-apple-silicon.dmg) | Macs with M1, M2, M3, M4 (macOS 12+) |
-| [HALO-Office-mac-intel.dmg](https://github.com/Josekpapa/halo-releases/releases/latest/download/HALO-Office-mac-intel.dmg) | Intel Macs (macOS 12+) |
-| [HALO-Notch-mac.dmg](https://github.com/Josekpapa/halo-releases/releases/latest/download/HALO-Notch-mac.dmg) | The notch app, any Mac on macOS 15+ |
+| [HALO-mac-apple-silicon.dmg](https://github.com/Josekpapa/halo-releases/releases/latest/download/HALO-mac-apple-silicon.dmg) | Macs with M1, M2, M3, M4 (macOS 12+) |
+| [HALO-mac-intel.dmg](https://github.com/Josekpapa/halo-releases/releases/latest/download/HALO-mac-intel.dmg) | Intel Macs (macOS 12+) |
 | [HALO-Office-windows-setup.exe](https://github.com/Josekpapa/halo-releases/releases/latest/download/HALO-Office-windows-setup.exe) | Windows 10/11 (64-bit) |
 
 ## Installing on Mac
